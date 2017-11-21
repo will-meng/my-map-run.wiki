@@ -47,3 +47,7 @@
 ## FRIEND INDEX
 
 ![friends](https://github.com/will-meng/mmr/blob/master/wiki/friends.png)
+
+## FRIENDS FIND
+
+![friends find](https://github.com/will-meng/mmr/blob/master/wiki/friends_find.png)

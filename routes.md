@@ -40,21 +40,21 @@ Note: friendships does not include a `GET` route because we will have these rout
 ---
 
 ## Frontend Routes
-+ `/auth/login`
-+ `/auth/signup`
++ `/login`
++ `/signup`
 + `/` - splash screen before login
-+ `/my_home/user_dashboard` - own dashboard, homepage when logged in
-+ `/my_home/activity_feed` - own feed (includes comments and comment form)
-+ `/account/my_profile` - user edit
-+ `/profile/:userId/user_dashboard` - other user's dashboard, default "show"
-+ `/profile/:userId/activity_feed` - other user's feed
-+ `/people/friends` - friends index
-+ `/people/friends/find` - user search (to add friends)
++ `/dashboard` - own dashboard, homepage when logged in
++ `/feed` - own feed (includes comments and comment form)
++ `/my_profile` - user edit
++ `/user/:userId/dashboard` - other user's dashboard, default "show"
++ `/user/:userId/feed` - other user's feed
++ `/friends` - friends index
++ `/friends/find` - user search (to add friends)
 + `/workouts` - workout index
 + `/workout/:workoutId` - workout show (includes comments and comment form)
 + `/workout/create` - create a workout
 + `/workout/edit/:workoutId` - update a workout
-+ `/routes/my_routes` - route index
-+ `/route/view/:routeId` - route show
-+ `/routes/create` - create a route
-+ `/routes/edit/:routeId` - update a route
++ `/routes` - route index
++ `/route/:routeId` - route show
++ `/route/create` - create a route
++ `/route/edit/:routeId` - update a route

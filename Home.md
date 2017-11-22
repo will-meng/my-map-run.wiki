@@ -2,7 +2,7 @@ Welcome to the mmr wiki!
 
 # mmr design documents
 
-[Live Site](http://www.google.com)
+[Live Site](http://www.mymap.run/)
 
 + [MVP list](mvp-list)
 + [Wireframes](wireframes)

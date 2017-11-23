@@ -50,7 +50,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null                       |
 | `creator_id`         | integer   | not null, indexed, foreign key |
-| `description`        | text      | not null                       |
+| `description`        | text      |                                |
 | `distance`           | float     | not null                       |
 | `waypoints`	       | float     | not null, array                |
 | `polyline`	       | string    | not null                       |

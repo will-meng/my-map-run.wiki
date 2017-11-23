@@ -34,7 +34,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null                       |
 | `user_id`            | integer   | not null, indexed, foreign key |
-| `date`	             | date	     | not null		                    |
+| `date`	       | date	   | not null                       |
 | `description`        | text      | not null                       |
 | `route_id`           | integer   | not null, indexed, foreign key |
 | `duration`           | integer   | not null                       |
@@ -52,7 +52,8 @@
 | `creator_id`         | integer   | not null, indexed, foreign key |
 | `description`        | text      | not null                       |
 | `distance`           | float     | not null                       |
-| `coordinates`	       | decimal   | not null, array                |
+| `waypoints`	       | float     | not null, array                |
+| `polyline`	       | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 

@@ -1,7 +1,10 @@
 Extra (pending Time):
+Loading spinners
 Gender on sign up form
 saving workouts with route creation
 
+CSS Polish:
+Check responsiveness min/max width for all pages
 
 Thu 11/23 Notes:
 Goal: Finish front end auth completely
@@ -22,4 +25,5 @@ Tasks:
 - Create index page filtered by specific user (will later be part of Dashboard)
 - Add ability to edit by sending data to create route form (use a partial)
 - Add delete button
+- Complete error handling
 - Add CSS to mimic actual site as much as possible

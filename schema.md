@@ -52,8 +52,9 @@
 | `creator_id`         | integer   | not null, indexed, foreign key |
 | `description`        | text      |                                |
 | `distance`           | float     | not null                       |
-| `waypoints`	       | float     | not null, array                |
+| `waypoints`	       | string    | not null                       |
 | `polyline`	       | string    | not null                       |
+| `bounds`	       | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 

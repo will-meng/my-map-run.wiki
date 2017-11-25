@@ -28,10 +28,18 @@ Tasks:
 - Complete error handling
 - Add CSS to mimic actual site as much as possible
 
+Summary:
+Did not finish as much as hoped. Still need about 1 day to finish routes.
+Need to implement static images on index page, editing routes, error handling, loading screen.
 
 Sat 11/25 Notes:
-To Do if time:
-- error box on name field
-- have separate show page for own/public routes
-- prevent editing of others' routes
+Goal: Finish minor features of routes to consider it 100% complete
+Tasks:
+- Allow editing of created routes
+- Get static thumbnail images to show on index page
+- Review any possible errors on create/edit page
+- Hide edit/delete buttons if current user is not the creator
+- have separate index page for own/public/specific user's routes
+
+Bonus (if time permits):
 - markers on show page map

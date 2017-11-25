@@ -38,6 +38,7 @@ Tasks:
 - Allow editing of created routes
 - Get static thumbnail images to show on index page
 - Review any possible errors on create/edit page
+- Add dropdown to Routes nav button (with All Routes, Create Route, My Routes)
 - Hide edit/delete buttons if current user is not the creator
 - have separate index page for own/public/specific user's routes
 - default descriptions if left blank

@@ -40,6 +40,7 @@ Tasks:
 - Review any possible errors on create/edit page
 - Hide edit/delete buttons if current user is not the creator
 - have separate index page for own/public/specific user's routes
+- default descriptions if left blank
 
 Bonus (if time permits):
 - markers on show page map

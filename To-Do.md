@@ -27,3 +27,10 @@ Tasks:
 - Add delete button
 - Complete error handling
 - Add CSS to mimic actual site as much as possible
+
+
+Sat 11/25 Notes:
+To Do if time:
+- error box on name field
+- have separate show page for own/public routes
+- prevent editing of others' routes

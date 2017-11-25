@@ -29,7 +29,9 @@
         name: "embarcadero loop",
       	description: "short easy loop from work",
       	distance: 2.67,
-      	coordinates: [{lat1, lng1}, {lat2, lng2}, {lat3, lng3}]
+      	waypoints: 'yhmeFfodjVnDQXtLXvLD~A~CF`ILn',
+        polyline: 'NfHZpL~CO|H]CR?rEDvIBl@Hv@`@',
+        bounds: '{"south":37.7541629,"west":-122.48468029999998,"north":37.786898,"east":-122.4153637}'
       },
       2: {
         id: 2,

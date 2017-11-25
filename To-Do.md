@@ -34,3 +34,4 @@ To Do if time:
 - error box on name field
 - have separate show page for own/public routes
 - prevent editing of others' routes
+- markers on show page map

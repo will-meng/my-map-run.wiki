@@ -1,5 +1,4 @@
 Extra (pending Time):
-Loading spinners
 Gender on sign up form
 saving workouts with route creation
 restricting routes to maximum of 10 per page.
@@ -46,10 +45,16 @@ Tasks:
 
 Bonus (if time permits):
 - create sub-nav menu for routes page
-- markers on show page map
+- markers on show page map (done)
 
 Bugs:
 - demo login doesn't go to homepage
 - logout does not send user to login page if they are on a non-protected path <-- container can use ownProps.history.push
 - deleting route redirects to all routes instead of user homepage 
 - clicking all routes then my routes does not show only own routes <-- nasty bug from timing of componentWillReceiveProps
+
+Summary: Finished routes (with a few bonuses left), continue onto dashboard/workouts
+
+Sun 11/26 Notes:
+Goal: Create workout front/back end loop. Have dashboard that shows recent workouts/routes and links to the full index pages.
+

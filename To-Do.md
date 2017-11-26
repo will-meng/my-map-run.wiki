@@ -46,3 +46,8 @@ Tasks:
 Bonus (if time permits):
 - create sub-nav menu for routes page
 - markers on show page map
+
+Bugs:
+- demo login doesn't go to homepage
+- deleting route redirects to all routes instead of homepage
+- clicking all routes then my routes does not show only own routes

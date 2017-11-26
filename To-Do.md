@@ -49,5 +49,6 @@ Bonus (if time permits):
 
 Bugs:
 - demo login doesn't go to homepage
+- logout does not send user to login page if they are on a non-protected path
 - deleting route redirects to all routes instead of homepage
 - clicking all routes then my routes does not show only own routes

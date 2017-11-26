@@ -2,6 +2,7 @@ Extra (pending Time):
 Loading spinners
 Gender on sign up form
 saving workouts with route creation
+restricting routes to maximum of 10 per page.
 
 CSS Polish:
 Check responsiveness min/max width for all pages

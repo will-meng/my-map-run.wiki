@@ -35,9 +35,10 @@
 | `name`               | string    | not null                       |
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `date`	       | date	   | not null                       |
-| `description`        | text      | not null                       |
+| `description`        | text      |                                |
 | `route_id`           | integer   | not null, indexed, foreign key |
 | `duration`           | integer   | not null                       |
+| `distance`           | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 

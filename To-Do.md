@@ -5,6 +5,7 @@ restricting routes to maximum of 10 per page.
 
 Refactor:
 Route Index routes should be filtered in container
+Paths should be exact?
 
 CSS Polish:
 Check responsiveness min/max width for all pages

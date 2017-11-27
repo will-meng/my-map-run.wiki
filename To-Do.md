@@ -63,6 +63,5 @@ Sun 11/26 Notes:
 Goal: Create workout front/back end loop. Have dashboard that shows recent workouts/routes and links to the full index pages.
 
 Bugs: 
-- route and distance need to load when available
-- create validate for total duration
-
+- route and distance need to load when available (done)
+- create validate for total duration (done)

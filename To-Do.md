@@ -66,3 +66,6 @@ Goal: Create workout front/back end loop. Have dashboard that shows recent worko
 Bugs: 
 - route and distance need to load when available (done)
 - create validate for total duration (done)
+
+Mon 11/27 Notes:
+Goal: Finish workout index page for specific user (no global workouts index), finish Friending backend logic and Friend index page to make/accept requests.

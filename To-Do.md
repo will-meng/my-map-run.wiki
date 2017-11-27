@@ -6,6 +6,7 @@ restricting routes to maximum of 10 per page.
 Refactor:
 Route Index routes should be filtered in container
 Route Index should only make 1 ajax request that returns user info as well (see workouts)
+refactor all pages before workout index to only make 1 ajax
 Paths should be exact?
 
 CSS Polish:

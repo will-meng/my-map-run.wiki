@@ -11,7 +11,8 @@
         description: "I was out of breathe the whole time :(",
       	route_id: 1,
       	duration: 1258,
-      	commentIds: []
+      	commentIds: [],
+        commenter_ids: []
       },
       2: {
         id: 2,

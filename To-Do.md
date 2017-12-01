@@ -4,6 +4,7 @@ saving workouts with route creation
 restricting routes to maximum of 10 per page.
 create workout link from route show
 get user's location, add location search
+map tools disappear when full screened
 
 Refactor:
 Route Index routes should be filtered in container

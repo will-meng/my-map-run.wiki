@@ -2,6 +2,7 @@ Extra (pending Time):
 Gender on sign up form
 saving workouts with route creation
 restricting routes to maximum of 10 per page.
+create workout link from route show
 
 Refactor:
 Route Index routes should be filtered in container

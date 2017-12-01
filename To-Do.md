@@ -3,6 +3,7 @@ Gender on sign up form
 saving workouts with route creation
 restricting routes to maximum of 10 per page.
 create workout link from route show
+get user's location, add location search
 
 Refactor:
 Route Index routes should be filtered in container

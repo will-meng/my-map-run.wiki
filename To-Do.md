@@ -5,6 +5,7 @@ restricting routes to maximum of 10 per page.
 create workout link from route show
 get user's location, add location search
 map tools disappear when full screened
+create links on other users' show pages
 
 Refactor:
 Route Index routes should be filtered in container
